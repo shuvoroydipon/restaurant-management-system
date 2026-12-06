@@ -1,6 +1,6 @@
 # Restaurant Management System
 
-A full-stack web application built with **Django + Django REST Framework** (backend) and **React.js** (frontend) — Batch 10, Module 31 Assignment.
+A full-stack web application built with **Django + Django REST Framework** (backend) and **React.js** (frontend) — 
 
 Restaurant owners manage food categories, menu items, tables, orders and billing. Customers register, browse the menu, add food to the cart, place orders and track order status.
 
@@ -101,10 +101,10 @@ To use a different backend URL, copy `.env.example` to `.env` and set `VITE_API_
 | GET | /api/dashboard/ | Dashboard statistics (admin) |
 | GET | /api/payments/ | Payment records |
 
-## Live Project Link
 
-(Deploy the backend on Render/Railway and the frontend on Vercel/Netlify, then paste the live URLs here.)
 
-## Screenshots
 
-(Add screenshots of the Home page, Menu, Cart, Checkout, My Orders and Admin Dashboard here.)
+
+
+
+
